@@ -1,18 +1,26 @@
-## Software engineer with code merged into Chromium.
+### Software engineer with code merged into Chromium.
 
-**Google Summer of Code 2025** · structured DNS errors in Chromium networking<br>
-[GSoC write-up](https://techliker.com/gsoc/) · [Chromium changes](https://chromium-review.googlesource.com/q/owner:diaochenhao@gmail.com)
-
-Engineer at **General Motors** (2024–25) and **Samsung R&D** (2022–23)<br>
-M.Eng., McMaster · GPA 4.00/4.00<br>
-B.Eng., NUIST · ranked first
-
-[LinkedIn](https://www.linkedin.com/in/chenhaodiao/)
+Previously at General Motors and Samsung&nbsp;R&D&nbsp;·&nbsp;[LinkedIn](https://www.linkedin.com/in/chenhaodiao/)
 
 <br>
 
-<p>
-<a href="https://techliker.com/smart-car-2021/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/moto-dark.webp"><img src="./assets/moto-light.webp" width="272" alt="Self-balancing motorcycle, national 2nd prize, 2021"></picture></a>
-<a href="https://techliker.com/wearable-rehab-mocap/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mocap-dark.webp"><img src="./assets/mocap-light.webp" width="272" alt="Wearable motion capture, best thesis, 2022: a person wearing leg sensors beside the matching 3D skeleton"></picture></a>
-<a href="https://techliker.com/ar-panoramic-calling/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ar-dark.webp"><img src="./assets/ar-light.webp" width="272" alt="AR 360° video calling, 2025: wearing AR glasses"></picture></a>
-</p>
+**[Structured DNS errors](https://techliker.com/gsoc/)**<br>
+Groundwork for telling a blocked site from a broken one.<br>
+GSoC 2025 · 3 changes merged · [Gerrit](https://chromium-review.googlesource.com/q/owner:diaochenhao@gmail.com)
+
+<p><a href="https://techliker.com/gsoc/"><picture><source media="(max-width: 600px)" srcset="./assets/dns-narrow.svg"><img src="./assets/dns.svg" width="846" alt="Data path with example values: a DNS response carries Extended DNS Error 15 with an operator ID and an incident ID; Chromium parses them into EdeOpt::FilteringDetails, and FilteringDetailsUrlGenerator builds a details link."></picture></a><br>
+<sub>Simplified, with example values. Behind a feature flag, off by default.</sub></p>
+
+<br>
+
+**Other projects**
+
+- [**AR 360° video calling**](https://techliker.com/ar-panoramic-calling/): Unity and Rokid AR glasses, 2025
+- [**Wearable motion capture**](https://techliker.com/wearable-rehab-mocap/): STM32 and IMU fusion, best thesis, 2022
+- [**Self-balancing motorcycle**](https://techliker.com/smart-car-2021/): sensor fusion and fuzzy PID, national 2nd prize, 2021
+- [**personal-codex-skills**](https://github.com/calvindiao/personal-codex-skills): agent skills and a shared AGENTS.md, with CI
+
+<br>
+
+<p><picture><source media="(max-width: 600px)" srcset="./assets/photos-narrow.webp"><img src="./assets/photos.webp" width="846" alt="Two photos: the motion capture mainboard wired to its sensor nodes, and the self-balancing motorcycle with its long sensor boom"></picture><br>
+<sub>Motion capture system and self-balancing motorcycle.</sub></p>
