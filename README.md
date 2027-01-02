@@ -1,27 +1,26 @@
-<div align="center">
+### Software engineer with code merged into Chromium.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/hero-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/hero-latte.svg?v=3"><img src="./profile/hero-mocha.svg?v=3" width="720" alt="Calvin Diao. Less clicking. More tinkering. A pixel-art title screen."></picture></p>
+Previously at General Motors and Samsung&nbsp;R&D&nbsp;·&nbsp;[LinkedIn](https://www.linkedin.com/in/chenhaodiao/)
 
-<p><b>From sensors and PID loops, through the browser's network stack, to AR headsets.</b><br>
-<sub>Toronto, Canada · M.Eng, McMaster University</sub></p>
+<br>
 
-<p><a href="https://techliker.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/btn-blog-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/btn-blog-latte.svg?v=3"><img src="./profile/btn-blog-mocha.svg?v=3" width="76" alt="BLOG: read the blog"></picture></a>
-<a href="https://chromium-review.googlesource.com/q/owner:diaochenhao@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/btn-gerrit-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/btn-gerrit-latte.svg?v=3"><img src="./profile/btn-gerrit-mocha.svg?v=3" width="96" alt="GERRIT: every Chromium change on Gerrit"></picture></a>
-<a href="https://www.linkedin.com/in/chenhaodiao/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/btn-linkedin-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/btn-linkedin-latte.svg?v=3"><img src="./profile/btn-linkedin-mocha.svg?v=3" width="116" alt="LINKEDIN: LinkedIn profile"></picture></a></p>
+**[Structured DNS errors](https://techliker.com/gsoc/)**<br>
+Groundwork for telling a blocked site from a broken one.<br>
+GSoC 2025 · 3 changes merged · [Gerrit](https://chromium-review.googlesource.com/q/owner:diaochenhao@gmail.com)
 
-<p>
-<a href="https://chromium-review.googlesource.com/q/owner:diaochenhao@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/world-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/world-latte.svg?v=3"><img src="./profile/world-mocha.svg?v=3" width="720" alt="Chromium, net and DNS: 3 merged and 1 in review. Open every change on Gerrit."></picture></a>
-<br><sup>Google Summer of Code 2025: <a href="https://techliker.com/gsoc/">Structured DNS errors in Chromium</a></sup></p>
+<p><a href="https://techliker.com/gsoc/"><picture><source media="(max-width: 600px)" srcset="./assets/dns-narrow.svg"><img src="./assets/dns.svg" width="846" alt="Data path with example values: a DNS response carries Extended DNS Error 15 with an operator ID and an incident ID; Chromium parses them into EdeOpt::FilteringDetails, and FilteringDetailsUrlGenerator builds a details link."></picture></a><br>
+<sub>Simplified, with example values. Behind a feature flag, off by default.</sub></p>
 
-<p>
-<a href="https://techliker.com/ar-panoramic-calling/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/project-ar360-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/project-ar360-latte.svg?v=3"><img src="./profile/project-ar360-mocha.svg?v=3" width="356" alt="AR360 panoramic calling, 2025: immersive video calls with Unity, Rokid AR glasses and an Insta360 panoramic camera. Read the blog post."></picture></a>
-<a href="https://github.com/calvindiao/personal-codex-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/project-skills-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/project-skills-latte.svg?v=3"><img src="./profile/project-skills-mocha.svg?v=3" width="356" alt="Personal Codex skills: Git-managed agent skills and shared AGENTS.md instructions for Mac, Windows and Linux, with CI. First skill: Evidence-led Engineering. Browse the repository."></picture></a>
-<a href="https://techliker.com/smart-car-2021/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/project-bike-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/project-bike-latte.svg?v=3"><img src="./profile/project-bike-mocha.svg?v=3" width="356" alt="Self-balancing motorcycle, 2021: sensor fusion and fuzzy PID, built for the Smart Car competition. National second prize. Read the blog post."></picture></a>
-<a href="https://techliker.com/wearable-rehab-mocap/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/project-mocap-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/project-mocap-latte.svg?v=3"><img src="./profile/project-mocap-mocha.svg?v=3" width="356" alt="Wearable motion capture and rehabilitation assessment system, 2022. Read the blog post."></picture></a>
-</p>
+<br>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/minigame-mocha.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./profile/minigame-latte.svg?v=3"><img src="./profile/minigame-mocha.svg?v=3" width="720" alt="Calvin Diao’s GitHub contribution graph. Score: 6163 contributions in the last year."></picture></p>
+**Other projects**
 
-<p><sub>Updated 2027-01-02. Colors from Catppuccin, snake by <a href="https://github.com/Platane/snk">snk</a>, name set in DotGothic16 (SIL OFL).</sub></p>
+- [**AR 360° video calling**](https://techliker.com/ar-panoramic-calling/): Unity and Rokid AR glasses, 2025
+- [**Wearable motion capture**](https://techliker.com/wearable-rehab-mocap/): STM32 and IMU fusion, best thesis, 2022
+- [**Self-balancing motorcycle**](https://techliker.com/smart-car-2021/): sensor fusion and fuzzy PID, national 2nd prize, 2021
+- [**personal-codex-skills**](https://github.com/calvindiao/personal-codex-skills): agent skills and a shared AGENTS.md, with CI
 
-</div>
+<br>
+
+<p><picture><source media="(max-width: 600px)" srcset="./assets/photos-narrow.webp"><img src="./assets/photos.webp" width="846" alt="Two photos: the motion capture mainboard wired to its sensor nodes, and the self-balancing motorcycle with its long sensor boom"></picture><br>
+<sub>Motion capture system and self-balancing motorcycle.</sub></p>
